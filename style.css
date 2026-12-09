@@ -1,0 +1,18 @@
+body {
+
+    background-color: plum;
+}
+h1 {
+    color:navy;
+    text-align: left;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+p {
+    font-family: 'times new roman';
+    color:yellow;
+
+}
+li {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color:yellow;
+}
